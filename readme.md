@@ -1,0 +1,3 @@
+O produto 3 trata-se de uma API para detectar rostos em cartas de Magic The Gathering. No caso usei a icônica carta "JesterCap" para detectar a presença de rosto.
+O template oferecido pela Azure estava muito complicado então fiz de maneira diferente usando IA e implementei usando a key e endpoint correto (na hora de mandar para o repositório remoto o GitHub barrou o push).
+No resultado ele ai identificar o rosto determinando seu tamanho.
